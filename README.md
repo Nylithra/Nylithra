@@ -3,15 +3,12 @@
 # Merhaba 👋, Ben Ali (Nylithra)
 ### 💻 Yazılım Geliştirici
 
-<img src="https://komarev.com/ghpvc/?username=nylithra&label=Profile%20views&color=0e75b6&style=flat" alt="nylithra views" />
-
 </div>
 
 ---
 
 ### 🚀 Hakkımda / Biyografi
-Yazılım Geliştirme Üzerine Çalışmalar Yapıyorum.
-Lanux Yazılım & Games
+Yaklaşık 5 Senedir Yazılım Üzerine Kendimi Geliştirmeye Çalışıyorum, Aktif Olarak Öğrenimime Devam Edip Kendimi İlerletmeyi Hedefliyorum.
 ---
 
 ### 🛠️ Diller ve Araçlar
